@@ -1,0 +1,5 @@
+node_modules/
+go-status.json
+*.log
+.env
+coverage/
