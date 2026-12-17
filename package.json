@@ -1,6 +1,6 @@
 {
   "name": "@zimniy/opencode-decision",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Typed decision provider for OpenCode System One models in OpenClaw.",
   "type": "module",
   "license": "MIT",
