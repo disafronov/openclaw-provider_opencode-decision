@@ -86,6 +86,3 @@ node --test
 
 MIT. Derived from `@ibiproductions/opencode-jev` (MIT); the original
 copyright notice is retained in `LICENSE`.
-
-<!-- refactor: test npm ->
-
