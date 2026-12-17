@@ -81,8 +81,3 @@ is unavailable, Go entries are dropped and only free models remain.
 ```sh
 node --test
 ```
-
-## License
-
-MIT. Derived from `@ibiproductions/opencode-jev` (MIT); the original
-copyright notice is retained in `LICENSE`.
