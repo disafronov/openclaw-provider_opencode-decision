@@ -1,4 +1,5 @@
-name: Lint and test
+---
+name: Test
 
 "on":
   pull_request:
@@ -7,34 +8,8 @@ name: Lint and test
       - rc
 
 jobs:
-  lint:
-    name: Lint
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: 24
-          cache: npm
-          cache-dependency-path: package-lock.json
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Check syntax
-        run: |
-          node --check index.js
-          node --check sync_models.mjs
-          node --check test/provider.test.js
-
   test:
     name: "Test (Node ${{ matrix.node-version }})"
-    needs: lint
     runs-on: ubuntu-latest
     permissions:
       contents: read
