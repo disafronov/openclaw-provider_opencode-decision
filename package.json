@@ -48,6 +48,9 @@
     "compat": {
       "pluginApi": ">=2026.10.7",
       "minGatewayVersion": "2026.10.7"
+    },
+    "build": {
+      "openclawVersion": "2026.12.12"
     }
   }
 }
