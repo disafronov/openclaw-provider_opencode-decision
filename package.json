@@ -1,0 +1,53 @@
+{
+  "name": "@zimniy/opencode-decision",
+  "version": "0.1.0",
+  "description": "Typed decision provider for OpenCode System One models in OpenClaw.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Dmitrii Safronov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/disafronov/openclaw-provider_opencode-decision.git"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "decision",
+    "jev",
+    "opencode",
+    "system-one"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE",
+    "sync_models.mjs"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.9.6"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.10.7",
+      "minGatewayVersion": "2026.10.7"
+    }
+  }
+}
